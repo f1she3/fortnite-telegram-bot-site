@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fortnite Telegram Bot - stats and weekly rankings for your squad</title>
+  <meta name="description" content="A self-hosted Telegram bot that brings Fortnite stats and an automatic weekly ranking to your group chat. Unofficial fan project.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6fde'/%3E%3Crect x='6' y='16' width='6' height='10' rx='1.5' fill='%23fff'/%3E%3Crect x='13' y='8' width='6' height='18' rx='1.5' fill='%23fff'/%3E%3Crect x='20' y='12' width='6' height='14' rx='1.5' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="./">
+        <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#2f6fde"/><rect x="6" y="16" width="6" height="10" rx="1.5" fill="#fff"/><rect x="13" y="8" width="6" height="18" rx="1.5" fill="#fff"/><rect x="20" y="12" width="6" height="14" rx="1.5" fill="#fff"/></svg>
+        Fortnite Telegram Bot
+      </a>
+      <nav>
+        <a href="./" aria-current="page">Home</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <h1>Stats and a weekly ranking for your Fortnite squad, right in Telegram</h1>
+      <p class="lead">Add the bot to your group chat, link your Epic Games account once, and get your Battle Royale stats on demand plus an automatic ranking of the group every week.</p>
+
+      <div class="notice">
+        This is an unofficial fan project, built for a group of friends and run on the maintainer's own hardware. It is not affiliated with, endorsed or sponsored by Epic Games.
+      </div>
+
+      <h2>What it does</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Your stats on demand</h3>
+          <p>Kills, deaths, K/D ratio, matches, score and play time, fetched live when you ask.</p>
+        </div>
+        <div class="card">
+          <h3>Weekly group ranking</h3>
+          <p>Every week the bot posts a podium of the group, based on progress since the previous week.</p>
+        </div>
+        <div class="card">
+          <h3>Secure account linking</h3>
+          <p>You sign in on Epic Games' own page. The bot never sees your password.</p>
+        </div>
+      </div>
+
+      <h2>Commands</h2>
+      <table>
+        <thead><tr><th>Command</th><th>What it does</th></tr></thead>
+        <tbody>
+          <tr><td><code>/start</code></td><td>Registers you and adds you to the current group's ranking.</td></tr>
+          <tr><td><code>/link</code></td><td>Sends you, in a private chat, a one-time link to sign in with your Epic Games account. The link expires after 10 minutes.</td></tr>
+          <tr><td><code>/stats</code></td><td>Shows your current lifetime Battle Royale stats.</td></tr>
+          <tr><td><code>/help</code></td><td>Lists the commands.</td></tr>
+        </tbody>
+      </table>
+      <p>The weekly ranking needs no command: it is posted automatically in each group the bot belongs to.</p>
+
+      <h2>How account linking works</h2>
+      <ol>
+        <li>You type <code>/link</code>. The bot answers in a private chat, so nobody else in the group can use your link.</li>
+        <li>The link opens the official Epic Games sign-in page, which asks you to allow the bot to read your basic profile.</li>
+        <li>Once you accept, Epic Games sends the bot your account ID and display name. The bot saves these two values and confirms in Telegram.</li>
+      </ol>
+      <p>The bot only requests Epic's <code>basic_profile</code> permission. It cannot see your email address, friends, purchases or payment details, and it cannot act on your account. Details are in the <a href="privacy.html">privacy policy</a>.</p>
+
+      <h2>How it is run</h2>
+      <p>The bot is self-hosted: it runs in Docker on hardware controlled by the maintainer, with a small local database. Public stats come from <a href="https://fortnite-api.com/">Fortnite-API</a>, a community API, and messages go through the <a href="https://core.telegram.org/bots/api">Telegram Bot API</a>. There are no ads, no payments and no tracking.</p>
+
+      <h2>Contact</h2>
+      <p>Questions, bug reports or data requests: <a href="mailto:f1she3@protonmail.com">f1she3@protonmail.com</a>.</p>
+    </div>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <p>Unofficial fan project. Fortnite and Epic Games are trademarks or registered trademarks of Epic Games, Inc. in the United States and elsewhere. Telegram is a trademark of Telegram FZ-LLC.</p>
+      <p><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of use</a> · <a href="mailto:f1she3@protonmail.com">Contact</a></p>
+    </div>
+  </footer>
+</body>
+</html>
