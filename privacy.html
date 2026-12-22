@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy policy - Fortnite Telegram Bot</title>
-  <meta name="description" content="What data the Fortnite Telegram Bot stores, why, who it is shared with and how to have it deleted.">
+  <title>Privacy policy - fn_tg_bot</title>
+  <meta name="description" content="What data fn_tg_bot stores, why, who it is shared with and how to have it deleted.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6fde'/%3E%3Crect x='6' y='16' width='6' height='10' rx='1.5' fill='%23fff'/%3E%3Crect x='13' y='8' width='6' height='18' rx='1.5' fill='%23fff'/%3E%3Crect x='20' y='12' width='6' height='14' rx='1.5' fill='%23fff'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -13,7 +13,7 @@
     <div class="wrap">
       <a class="brand" href="./">
         <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#2f6fde"/><rect x="6" y="16" width="6" height="10" rx="1.5" fill="#fff"/><rect x="13" y="8" width="6" height="18" rx="1.5" fill="#fff"/><rect x="20" y="12" width="6" height="14" rx="1.5" fill="#fff"/></svg>
-        Fortnite Telegram Bot
+        fn_tg_bot
       </a>
       <nav>
         <a href="./">Home</a>
@@ -26,9 +26,9 @@
   <main>
     <div class="wrap">
       <h1>Privacy policy</h1>
-      <p class="meta">Effective 20 December 2026</p>
+      <p class="meta">Effective 22 December 2026</p>
 
-      <p>This policy explains what the Fortnite Telegram Bot (the "bot") stores about you, why, who it is shared with and how to have it deleted. The bot is a non-commercial fan project run by its maintainer, f1she3 (the "maintainer"), who is responsible for the data described here. Contact: <a href="mailto:f1she3@protonmail.com">f1she3@protonmail.com</a>.</p>
+      <p>This policy explains what fn_tg_bot (the "bot") stores about you, why, who it is shared with and how to have it deleted. The bot is a non-commercial fan project of the fn_tg_bot organization, run by its maintainer, f1she3 (the "maintainer"), who is responsible for the data described here. Contact: <a href="mailto:f1she3@protonmail.com">f1she3@protonmail.com</a>.</p>
 
       <h2>What the bot stores</h2>
       <table>
@@ -64,9 +64,9 @@
 
       <h2>What the bot does not store</h2>
       <ul>
-        <li>Your Epic Games password. You sign in on Epic's own page and the bot never sees it.</li>
-        <li>Epic access or refresh tokens. The bot uses the token Epic returns once, to read your account ID and display name, then discards it.</li>
-        <li>Your email address, friends list, purchases or payment details. The bot only requests Epic's <code>basic_profile</code> permission, which does not include them.</li>
+        <li>Your Epic Games password. The bot never receives it.</li>
+        <li>Sign-in tokens. The bot uses the token it receives at sign-in once, to read your account ID and display name, then discards it.</li>
+        <li>Your email address, friends list, purchases or payment details. The bot does not request them.</li>
         <li>The content of your messages.</li>
       </ul>
 
@@ -74,7 +74,7 @@
       <p>The data is never sold, rented or used for advertising. It only flows to the services the bot needs in order to work:</p>
       <ul>
         <li><strong>Telegram</strong>, which delivers the bot's messages (<a href="https://telegram.org/privacy">Telegram privacy policy</a>).</li>
-        <li><strong>Epic Games</strong>, which handles the sign-in when you link your account (<a href="https://www.epicgames.com/site/privacypolicy">Epic Games privacy policy</a>).</li>
+        <li><strong>Epic Games</strong>, through the account sign-in used by <code>/link</code>. How Epic Games handles your data is described in its own <a href="https://legal.epicgames.com/epicgames/privacy-policy">privacy policy</a>.</li>
         <li><strong>Fortnite-API</strong> (<a href="https://fortnite-api.com/">fortnite-api.com</a>), which receives your Epic account ID or display name to return your public stats.</li>
         <li><strong>Tailscale</strong>, which relays the encrypted connection that brings you back from the Epic sign-in page to the bot.</li>
       </ul>
@@ -88,6 +88,7 @@
         <li>Your data is kept while you use the bot.</li>
         <li>When you leave a group, you are removed from that group's ranking.</li>
         <li>When the bot is removed from a group, that group's record is deleted.</li>
+        <li>Technical logs are kept in a size-limited store that rotates automatically, so older entries are overwritten as new ones are written.</li>
         <li>On request, all data about you is deleted within one month.</li>
       </ul>
 
@@ -104,7 +105,7 @@
 
   <footer class="site">
     <div class="wrap">
-      <p>Unofficial fan project. Fortnite and Epic Games are trademarks or registered trademarks of Epic Games, Inc. in the United States and elsewhere. Telegram is a trademark of Telegram FZ-LLC.</p>
+      <p>fn_tg_bot is an unofficial fan project, published by the fn_tg_bot organization and maintained by f1she3. Fortnite and Epic Games are trademarks or registered trademarks of Epic Games, Inc. in the United States and elsewhere. Telegram is a trademark of Telegram FZ-LLC.</p>
       <p><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of use</a> · <a href="mailto:f1she3@protonmail.com">Contact</a></p>
     </div>
   </footer>
